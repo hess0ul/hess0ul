@@ -126,35 +126,35 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 49.71%
+        Python 52.98%
       </text>
     </g>
   </g><g transform="translate(0, 32)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#89e051" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Shell 17.26%
+        Shell 16.40%
       </text>
     </g>
   </g><g transform="translate(0, 64)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 16.36%
+        JavaScript 15.67%
       </text>
     </g>
   </g><g transform="translate(0, 96)">
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#7355dd" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C# 11.98%
+        C# 7.68%
       </text>
     </g>
   </g><g transform="translate(0, 128)">
     <g class="stagger" style="animation-delay: 1050ms">
-      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <circle cx="5" cy="6" r="5" fill="#012456" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        AutoHotkey 4.69%
+        PowerShell 7.26%
       </text>
     </g>
   </g>
@@ -165,8 +165,8 @@
        <g class="stagger" style="animation-delay: 600ms">
         <path
           data-testid="lang-donut"
-          size="49.71"
-          d="M 117.69914631707101 173.32392654466122 A 56.66666666666667 56.66666666666667 0 0 0 116.66666666666667 60"
+          size="52.99"
+          d="M 106.08336832645789 172.33627154539062 A 56.66666666666667 56.66666666666667 0 1 0 116.66666666666667 60"
           stroke="#3572A5"
           fill="none"
           stroke-width="12">
@@ -176,8 +176,8 @@
        <g class="stagger" style="animation-delay: 700ms">
         <path
           data-testid="lang-donut"
-          size="17.26"
-          d="M 67.06083442742758 144.05959493225336 A 56.66666666666667 56.66666666666667 0 0 0 117.69914631707101 173.32392654466122"
+          size="16.4"
+          d="M 63.4840294793851 136.22985180909905 A 56.66666666666667 56.66666666666667 0 0 0 106.08336832645789 172.33627154539062"
           stroke="#89e051"
           fill="none"
           stroke-width="12">
@@ -187,8 +187,8 @@
        <g class="stagger" style="animation-delay: 800ms">
         <path
           data-testid="lang-donut"
-          size="16.36"
-          d="M 67.58596074246532 88.343612151075 A 56.66666666666667 56.66666666666667 0 0 0 67.06083442742758 144.05959493225336"
+          size="15.67"
+          d="M 70.94826336025787 83.18624387627078 A 56.66666666666667 56.66666666666667 0 0 0 63.4840294793851 136.22985180909905"
           stroke="#f1e05a"
           fill="none"
           stroke-width="12">
@@ -198,8 +198,8 @@
        <g class="stagger" style="animation-delay: 900ms">
         <path
           data-testid="lang-donut"
-          size="11.98"
-          d="M 100.20868392782147 62.44263218675191 A 56.66666666666667 56.66666666666667 0 0 0 67.58596074246532 88.343612151075"
+          size="7.68"
+          d="M 91.70481128043717 65.79411132699381 A 56.66666666666667 56.66666666666667 0 0 0 70.94826336025787 83.18624387627078"
           stroke="#7355dd"
           fill="none"
           stroke-width="12">
@@ -209,9 +209,9 @@
        <g class="stagger" style="animation-delay: 1000ms">
         <path
           data-testid="lang-donut"
-          size="4.69"
-          d="M 116.66666666666671 60 A 56.66666666666667 56.66666666666667 0 0 0 100.20868392782147 62.44263218675191"
-          stroke="#858585"
+          size="7.26"
+          d="M 116.66666666666671 60 A 56.66666666666667 56.66666666666667 0 0 0 91.70481128043717 65.79411132699381"
+          stroke="#012456"
           fill="none"
           stroke-width="12">
         </path>
